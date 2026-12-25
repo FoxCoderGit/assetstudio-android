@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="AssetStudio for Android banner" width="100%"></p>
 
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
+
 <h1 align="center">AssetStudio for Android</h1>
 
 <p align="center">Experimental .NET for Android port of AssetStudio to pick a folder and export supported Unity assets on-device.</p>
